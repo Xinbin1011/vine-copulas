@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vine Copulas · Demos and workbook</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#152f2a;font:16px/1.55 "Segoe UI",sans-serif}main,header,footer{max-width:1090px;margin:auto;padding:0 5%}header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:14px;padding-block:20px}a{color:#0057ae;text-underline-offset:4px}nav{display:flex;gap:20px}nav a{color:inherit}h1,h2,h3{font:normal 32px/1.15 Georgia,serif;margin:0 0 14px}h1{font-size:clamp(48px,7vw,82px);letter-spacing:-.04em}h3{font-size:26px}p{margin:0 0 18px;color:#465752;max-width:65ch}.intro{border-top:1px solid #c2cbc1;padding:48px 0 22px}.intro p{font-size:20px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}article{border-top:3px solid #17332c;padding:20px 0;display:flex;flex-direction:column;align-items:start}article a{margin-top:auto;background:#17332c;color:white;padding:11px 18px;text-decoration:none;border-radius:3px;font-weight:600}article a:hover{background:#0057ae}small{font-size:12px;letter-spacing:.12em;font-weight:600;display:block;margin-bottom:12px}section{padding:32px 0;border-top:1px solid #c2cbc1;margin-top:20px}figure{margin:0}figure img{display:block;width:100%;aspect-ratio:1.78;object-fit:contain;background:white;border:1px solid #dddcd5;margin-bottom:8px}figure a{display:block;font-weight:600}footer{border-top:1px solid #c2cbc1} @media(max-width:670px){.grid{grid-template-columns:1fr;gap:15px}.intro{padding-top:28px}header nav{gap:14px}}
+</style></head><body>
+<header><strong>Vine Copulas Working Party</strong><nav><a href="#demos">Demos</a><a href="#workbook">Workbook</a><a href="#diagrams">Diagrams</a></nav></header>
+<main><div class="intro"><h1>Vine Copulas</h1><p>How do assumptions about dependence change the capital we calculate?</p></div>
+<div class="grid" id="demos">
+<article><small>01 / MODEL DEPENDENCE</small><h3>Harrison’s Z method</h3><p>Join two sets of simulated rows. Set beliefs about how risks move together, then see how pairing by Z changes combined losses and capital.</p><a href="https://xinbin1011.github.io/vine-model-dependence/">Open Z demo →</a></article>
+<article><small>02 / MATRIX COMPLETION</small><h3>Correlation matrix completion</h3><p>Start with a partially specified correlation matrix. Follow a partial correlation vine to calculate the missing entries.</p><a href="https://xinbin1011.github.io/vine-matrix-completion/">Open Matrix Completion Demo →</a></article>
+</div>
+<section id="workbook"><h2>Workbook</h2><p>Compare a single anchor pair with Harrison’s Z method in Excel. The workbook has its own example data and assumptions, so its figures can differ from the interactive demo.</p><a href="methods.xlsx" download>Download Vine Copula Methods Illustration ↓</a> · XLSX, 3.4 MB</section>
+<section id="diagrams"><h2>Diagrams</h2><p>Select a diagram to see it at full size.</p><div class="grid">
+<figure><a href='1.png'><img loading='lazy' src='1.png' alt=''>1. Choosing the Z copulas ↗</a></figure>
+<figure><a href='2.png'><img loading='lazy' src='2.png' alt=''>2. Dependence between the models ↗</a></figure>
+<figure><a href='3.png'><img loading='lazy' src='3.png' alt=''>3. Calibration loop ↗</a></figure>
+<figure><a href='4.png'><img loading='lazy' src='4.png' alt=''>4. Matching rows and calculating capital ↗</a></figure>
+<figure><a href='5.png'><img loading='lazy' src='5.png' alt=''>5. The seven-variable vine ↗</a></figure>
+<figure><a href='6.png'><img loading='lazy' src='6.png' alt=''>6. Two vines joined at Z ↗</a></figure>
+</div></section></main>
+<footer><span>© 2026 Xinbin Xu · <a href="LICENSE.txt">Demo and materials licence</a></span><a href="https://github.com/Xinbin1011/vine-matrix-completion/blob/main/LICENSE">Matrix Completion · MIT</a><a href="mailto:xinbinxu@outlook.com">Email</a></footer></body></html>
